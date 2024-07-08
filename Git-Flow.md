@@ -5,8 +5,7 @@
 브랜치를 나누는 방법에 대한 분류 중 하나로, 브랜치를 5종류로 나누어 관리하는 전략이다.
 <br>
 
-- 브랜치 종류: main, develop, feature, release, hotfix
-<br>
+- 브랜치 종류: main, develop, feature, release, hotfix <br>
 
 ## 1.2. branch 종류
 1. **main(master) 브랜치**
@@ -15,12 +14,11 @@
     
     제품을 출시할 때 해당 브랜치를 사용하며, release 브랜치에서 QA 검사가 끝난 후 main으로 병합하여 출시
 <br>
-    
+
 2. **develop 브랜치**
     
     **다음 출시 버전을 개발**하는 브랜치로 feature에서 개발된 코드들이 합쳐짐
 <br>
-    
 3. **feature 브랜치**
     
     각 **기능을 개발**하는 브랜치.
