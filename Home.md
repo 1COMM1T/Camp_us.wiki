@@ -7,4 +7,4 @@
 <br>
 
 ## 2. Spring Cloud
-### 2.1. [Spring Security](https://github.com/1COMM1T/Camp_us.wiki.git)
+### 2.1. [Spring Security](https://github.com/1COMM1T/Camp_us/wiki/Spring-Security)
