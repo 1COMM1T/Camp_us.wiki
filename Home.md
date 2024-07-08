@@ -13,6 +13,6 @@
 <br>
 
 ## 3. DB
-### 3.1 [NoSQL](https://github.com/1COMM1T/Camp_us/wiki/NoSQL)
-### 3.2 [DB 비교](https://github.com/1COMM1T/Camp_us/wiki/DB-%EB%B9%84%EA%B5%90)
+### 3.1 [NoSQL](https://github.com/1COMM1T/Camp_us/wiki/3.1-NoSQL)
+### 3.2 [DB 비교](https://github.com/1COMM1T/Camp_us/wiki/3.2-DB-%EB%B9%84%EA%B5%90)
 ### 3.2.1 [데이터 용량 추정](https://github.com/1COMM1T/Camp_us/wiki/3.2.1-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9A%A9%EB%9F%89-%EC%B6%94%EC%A0%95)
