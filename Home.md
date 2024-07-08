@@ -1,7 +1,7 @@
 # Index
 ## 1. Git branch 전략
 ### 1.1. [Git Flow](https://github.com/1COMM1T/Camp_us.wiki.git)
-### 1.2. [Github Flow]
+### 1.2. [Github Flow](https://github.com/1COMM1T/Camp_us.wiki.git)
 ### 1.3. [Git flow vs Github flow]
 
 <br>
