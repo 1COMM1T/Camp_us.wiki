@@ -1,4 +1,4 @@
-## 설명
+## 개념
 
 - Spring Security란?
     - 인증(Authentication), 권한(Authorize) 부여 및 보호 기능을 제공하는 프레임워크
