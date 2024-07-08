@@ -3,6 +3,7 @@
 ### 1.1. [Git Flow](https://github.com/1COMM1T/Camp_us/wiki/1.1.-Git-Flow)
 ### 1.2. [Github Flow](https://github.com/1COMM1T/Camp_us/wiki/1.2.-Github-Flow)
 ### 1.3. [Git flow vs Github flow](https://github.com/1COMM1T/Camp_us/wiki/1.3.-Git-flow-vs-Github-flow)
+### 1.4. [Merge 전략과 다양한 Merge 유형](https://github.com/1COMM1T/Camp_us/wiki/1.4.-Merge-전략과-다양한-Merge-유형)
 
 <br>
 
