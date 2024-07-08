@@ -51,3 +51,6 @@
 
 ![gitflow](https://github.com/1COMM1T/Camp_us/assets/87284220/ebaa7396-7d00-47c5-a53e-bf5f25b6712b)
 
+## 1.3. git flow 장점
+
+## 1.4. git flow 단점
