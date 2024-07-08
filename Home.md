@@ -13,4 +13,4 @@
 <br>
 
 ## 3. DB
-### 3.1 [DB](https://github.com/1COMM1T/Camp_us/wiki/NoSQL)
+### 3.1 [NoSQL](https://github.com/1COMM1T/Camp_us/wiki/NoSQL)
