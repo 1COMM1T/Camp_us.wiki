@@ -1,4 +1,4 @@
-## Spring Security
+## 설명
 
 - Spring Security란?
     - 인증(Authentication), 권한(Authorize) 부여 및 보호 기능을 제공하는 프레임워크
@@ -26,6 +26,8 @@
 
 ![시큐리티 아키텍처](https://github.com/1COMM1T/Camp_us/assets/105986200/a3e47d13-306b-462e-916c-2572bd36bfe8)
 
+## 작동순서
+
 1. Http Request 수신
     1. 사용자가 로그인 정보와 함께 인증 요청을 한다.
 2. 유저 자격을 기반으로 인증토큰 생성
@@ -48,6 +50,8 @@
     1. Authentication 객체를 Security Context에 저장한다.
 
 ⇒ 최종적으로 SecurityContextHolder는 세션 영역에 있는 SecurityContext에 Authentication객체를 저장
+
+## 각 역할별 정리
 
 - AuthenticationFilter
     - 사용자의 인증 요청을 가로채고 처리한다. 보안 필터 체인의 일부로, 사용자가 로그인할때 인증 프로세스를 시작하는 역할
