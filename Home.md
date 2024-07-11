@@ -22,3 +22,4 @@
 
 ## 4. Spring
 ### 4.1 [초기 설정](https://github.com/1COMM1T/Camp_us/wiki/Spring-setting)
+### 4.2 [Chatbot 과 lex](https://github.com/1COMM1T/Camp_us/wiki/AI-CHATBOT-%EA%B4%80%EB%A0%A8-%EC%A1%B0%EC%82%AC)
