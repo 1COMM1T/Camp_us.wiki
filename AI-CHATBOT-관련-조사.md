@@ -6,6 +6,11 @@
 예시: 특정 EC2 인스턴스가 중지되었을 때 Slack에 알림을 보내거나, 특정 Lambda 함수에서 에러가 발생했을 때 Amazon Chime으로 알림을 보내는 것 등이 포함됩니다.
 서비스 화면에서 유저 상호작용:
 
+<br>
+<br>
+<br>
+
+
 
 
 ![image](https://github.com/user-attachments/assets/4842b2fc-8df8-45c3-a593-d4e0d767a484)
