@@ -16,7 +16,6 @@
 ## 3. NoSQL
 ### 3.1 [개념](https://github.com/1COMM1T/Camp_us/wiki/3.1-NoSQL)
 ### 3.2 [DynamoDB](https://github.com/1COMM1T/Camp_us/wiki/3.2-DynamoDB)
-### 3.3 [데이터 용량 추정](https://github.com/1COMM1T/Camp_us/wiki/3.2.1-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9A%A9%EB%9F%89-%EC%B6%94%EC%A0%95)
 
 <br>
 
