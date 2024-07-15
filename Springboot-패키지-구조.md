@@ -96,3 +96,19 @@ com
 
 - 프로젝트의 복잡성과 팀 협업 방식에 따라 적합한 구조를 선택.
 - 계층형 구조는 이해와 유지보수가 용이, 도메인형 구조는 코드 응집도가 높고 관리가 쉬움.
+
+
+현재 구상중인 패키지 구조
+
+```java
+com.commit.
+ㄴ camp_reserve  
+	ㄴ common
+		ㄴ config       
+	ㄴ controller       
+	ㄴ domain        
+	ㄴ dto
+	ㄴ repository       
+	ㄴ service         
+	ㄴ view
+```
