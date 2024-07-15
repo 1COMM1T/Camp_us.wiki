@@ -101,14 +101,15 @@ com
 현재 구상중인 패키지 구조
 
 ```java
-com.commit.
-ㄴ camp_reserve  
-	ㄴ common
-		ㄴ config       
-	ㄴ controller       
-	ㄴ domain        
-	ㄴ dto
-	ㄴ repository       
-	ㄴ service         
-	ㄴ view
+com
+ㄴcommit
+	ㄴ camp_reserve  
+		ㄴ common
+			ㄴ config       
+		ㄴ controller       
+		ㄴ domain        
+		ㄴ dto
+		ㄴ repository       
+		ㄴ service         
+		ㄴ view
 ```
