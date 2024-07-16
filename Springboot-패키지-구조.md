@@ -103,13 +103,13 @@ com
 ```java
 com
 ㄴcommit
-	ㄴ camp_reserve  
+	ㄴ camp_reserve
 		ㄴ common
-			ㄴ config       
-		ㄴ controller       
-		ㄴ domain        
+			ㄴ config
+		ㄴ controller
+		ㄴ entity
 		ㄴ dto
-		ㄴ repository       
-		ㄴ service         
+		ㄴ repository
+		ㄴ service
 		ㄴ view
 ```
