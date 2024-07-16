@@ -4,9 +4,9 @@
 - 사용이유
     - 자바 직렬화 형태의 데이터 교환은 자바 시스템 간의 데이터 교환을 위해서 존재
     - 자바 직렬화는 자바 시스템에서 개발에 최적화 되어있다
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/d57ec664-578c-488b-92a4-ab30c1d79177/efed2307-656d-4f7e-bfc0-15777fc33f77/30310685-d41f-4a7c-97cc-3924bccd369c.png)
-    
+
+![serializable](https://github.com/user-attachments/assets/ac6bbd47-a00f-4d4a-8b9a-a3553b273d9a)
+
 
 - 사용하는 경우
     - Entity의 연관관계
