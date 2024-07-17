@@ -11,6 +11,7 @@
 ## 2.1. [Spring Security](https://github.com/1COMM1T/Camp_us/wiki/Spring-Security)
 ### 2.1.1 [OAuth](https://github.com/1COMM1T/Camp_us/wiki/OAuth)
 ## 2.2. [OpenFeign](https://github.com/1COMM1T/Camp_us/wiki/2.2.-OpenFeign)
+### 2.2.1. [OpenFeign 사용하기](https://github.com/1COMM1T/Camp_us/wiki/2.2.1.-OpenFeign-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 <br>
 
