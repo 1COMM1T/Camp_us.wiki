@@ -1,2 +1,1 @@
-- 참고 사이트
-https://mangkyu.tistory.com/278
+- 참고 사이트: [[Spring] OpenFeign이란? OpenFeign 소개 및 사용법](https://mangkyu.tistory.com/278)
