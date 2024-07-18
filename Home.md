@@ -42,3 +42,8 @@
 
 # 6. Chatbot AI
 ## 6.1. [AWS Chatbot 과 lex](https://github.com/1COMM1T/Camp_us/wiki/6.1.-AI-CHATBOT-%EA%B4%80%EB%A0%A8-%EC%A1%B0%EC%82%AC)
+
+<br>
+
+# 7. TEST
+## 7.1. [Locust Test 특징 및 사용법](https://github.com/1COMM1T/Camp_us/wiki/7.1.-Locust-Test)
