@@ -35,7 +35,7 @@
 ## 5.1. [Jackson](https://adjh54.tistory.com/375#3.%20%EB%A7%A4%ED%95%91%ED%95%A0%20JSON%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%99%95%EC%9D%B8-1) - 수정 필요
 ## 5.2. [Jackson vs Gson](https://velog.io/@z-no_on/JSON-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-JacksonGSON-%EB%B9%84%EA%B5%90) - 수정 필요
 ## 5.3. [JSON을 사용하는 이유 & 파싱하는 이유](https://github.com/1COMM1T/Camp_us/wiki/5.3.-JSON%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8C%8C%EC%8B%B1%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
-## 5.4. [직렬화(Serialization)](https://github.com/1COMM1T/Camp_us/wiki/5.4.-%EC%A7%81%EB%A0%AC%ED%99%94(Serialization)
+## 5.4. [직렬화(Serialization)](https://github.com/1COMM1T/Camp_us/wiki/5.4.-%EC%A7%81%EB%A0%AC%ED%99%94(Serialization))
 
 
 <br>
