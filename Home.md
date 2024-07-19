@@ -47,3 +47,8 @@
 
 # 7. TEST
 ## 7.1. [Locust Test 특징 및 사용법](https://github.com/1COMM1T/Camp_us/wiki/7.1.-Locust-Test)
+
+<br>
+
+# 8. Cache
+## 8.1 Caffeine cache 
