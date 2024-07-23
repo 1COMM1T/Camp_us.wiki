@@ -52,3 +52,9 @@
 
 # 8. Cache
 ## 8.1 [Caffeine 캐시](https://github.com/1COMM1T/Camp_us/wiki/8.1-Caffeine-%EC%BA%90%EC%8B%9C)
+
+<br>
+
+# 9. Paginnation
+## 9.1 [페이지네이션이란](https://github.com/1COMM1T/Camp_us/wiki/9.1-Pagination)
+## 9.1.1[오프셋기반 vs 커서 기반]()
