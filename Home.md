@@ -62,4 +62,5 @@
 <br>
 
 # 10. Swagger
+## 10.1 [Swagger란](https://github.com/1COMM1T/Camp_us/wiki/Swagger%EB%9E%80)
 ## 10.2 [Swagger UI란](https://github.com/1COMM1T/Camp_us/wiki/10.2-Swagger-UI)
