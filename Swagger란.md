@@ -41,7 +41,7 @@ Swagger는 자동화된 문서화와 효율적인 협업 환경을 제공으로 
  3.  실시간 업데이트와 테스트 기능은 API 개발과 유지보수에 있어 필수적인 도구로 떠오르는 중!  
 Swagger를 사용하고, 이를 통해 개발자들은 보다 효율적이고 신뢰성 있는 API 개발 환경을 구축.
 
-
+<br><br><br><br>
 ### Swagger가 지원하는 종류
 
 1. **Swagger Specification (OpenAPI Specification)**: API를 정의하고 문서화하는 표준 형식.
