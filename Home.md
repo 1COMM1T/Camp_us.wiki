@@ -52,7 +52,7 @@
 
 # 8. Cache
 ## 8.1 [Caffeine 캐시](https://github.com/1COMM1T/Camp_us/wiki/8.1-Caffeine-%EC%BA%90%EC%8B%9C)
-## 8.2. [Redis 캐시]
+## 8.2. [Redis 캐시](https://github.com/1COMM1T/Camp_us/wiki/8.2.-Redis-%EC%BA%90%EC%8B%9C)
 
 <br>
 
