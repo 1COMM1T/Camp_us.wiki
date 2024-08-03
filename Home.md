@@ -40,9 +40,10 @@
 
 <br>
 
-# 6. Chatbot AI
+# 6. AI Chatbot
 ## 6.1. [AWS Chatbot 과 lex](https://github.com/1COMM1T/Camp_us/wiki/6.1.-AI-CHATBOT-%EA%B4%80%EB%A0%A8-%EC%A1%B0%EC%82%AC)
 ## 6.2. [AI API](https://github.com/1COMM1T/Camp_us/wiki/6.2.-AI-API)
+## 6.2.[ChatBot 관련]()
 <br>
 
 # 7. TEST
