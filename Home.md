@@ -43,7 +43,7 @@
 # 6. AI Chatbot
 ## 6.1. [AWS Chatbot 과 lex](https://github.com/1COMM1T/Camp_us/wiki/6.1.-AI-CHATBOT-%EA%B4%80%EB%A0%A8-%EC%A1%B0%EC%82%AC)
 ## 6.2. [AI API](https://github.com/1COMM1T/Camp_us/wiki/6.2.-AI-API)
-## 6.2.[ChatBot 관련]()
+## 6.2.1. [ChatBot 관련](https://github.com/1COMM1T/Camp_us/wiki/Chatbot-%EC%84%A0%ED%83%9D-%EA%B4%80%EB%A0%A8)
 <br>
 
 # 7. TEST
