@@ -55,7 +55,7 @@ AWS 서비스와의 통합 | AWS Lambda, CloudWatch, DynamoDB, S3 등과 통합 
 </ul>
 <!-- notionvc: df230c3f-5493-4525-90a3-6bb0e1ad6094 --><!--EndFragment-->
 
-
+<br><br>
 
 ### OpenAI GPT-4 (ChatGPT)와 AWS Lex 비교
 
@@ -72,6 +72,7 @@ AWS 서비스와의 통합 | AWS Lambda, CloudWatch, DynamoDB, S3 등과 통합 
     - **AWS 통합**: Lambda, DynamoDB, RDS 등 AWS 서비스와의 원활한 통합.
     - **구조화된 대화 흐름**: 인텐트와 슬롯을 사용하여 대화 흐름을 쉽게 정의.
     - **적용 예시**: 예약 절차 안내, 정형화된 질의응답.
+
 
 ### 주요 기능 및 활용 방안
 
