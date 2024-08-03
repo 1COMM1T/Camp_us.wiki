@@ -1,7 +1,5 @@
-<html>
-<body>
-![image](https://github.com/user-attachments/assets/169e3363-73b3-434e-ae15-f8fc5d6993bf)
-<p><a href=""></a></p>
+
+![image](https://github.com/user-attachments/assets/b5926d65-0af0-4812-8e33-c5ce864740b5)
 <h3>설계 구조 설명</h3>
 <ol>
 <li><strong>Amazon CloudWatch</strong>: 모니터링 및 경고 설정.</li>
@@ -56,5 +54,3 @@ AWS 서비스와의 통합 | AWS Lambda, CloudWatch, DynamoDB, S3 등과 통합 
 </li>
 </ul>
 <!-- notionvc: df230c3f-5493-4525-90a3-6bb0e1ad6094 --><!--EndFragment-->
-</body>
-</html>
