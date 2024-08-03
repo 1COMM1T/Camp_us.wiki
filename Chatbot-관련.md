@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/a5d02dc5-2dbe-4c02-b7f1-1d4455c09064/41275399-061c-4d80-83e7-f3595802e3ce/AI_CHATBOT_%EC%84%A4%EA%B3%84_%EC%88%9C%EC%84%9C.jpg" alt="AI CHATBOT 설계 순서.jpg"></p>
+![image](https://github.com/user-attachments/assets/169e3363-73b3-434e-ae15-f8fc5d6993bf)
 <p><a href=""></a></p>
 <h3>설계 구조 설명</h3>
 <ol>
