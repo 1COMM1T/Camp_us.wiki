@@ -57,7 +57,7 @@ AWS 서비스와의 통합 | AWS Lambda, CloudWatch, DynamoDB, S3 등과 통합 
 
 <br><br>
 
-### OpenAI GPT-4 (ChatGPT)와 AWS Lex 비교
+### OpenAI GPT-4 (ChatGPT)와 AWS Lex 선택시
 
 ### OpenAI GPT-4 (ChatGPT)
 
