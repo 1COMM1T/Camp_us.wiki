@@ -72,4 +72,5 @@
 # 11. APM
 ## 11.1 [APM란](https://github.com/1COMM1T/Camp_us/wiki/11.1.-APM-%EC%9D%B4%EB%9E%80)
 ## 11.2 [APM 종류](https://github.com/1COMM1T/Camp_us/wiki/11.2.-APM-%EC%A2%85%EB%A5%98)
+## 11.2 [Pinpoint vs Elastic APM](https://github.com/1COMM1T/Camp_us/wiki/11.2.1-Pinpoint-VS-Elastic-APM)
 ## 11.3 [APM 사용법]()
