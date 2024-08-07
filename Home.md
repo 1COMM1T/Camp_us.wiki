@@ -80,4 +80,4 @@
 <br>
 
 # 12. etc.
-## 12.1 [가비지 컬렉터(GC)]
+## 12.1 [GC](https://github.com/1COMM1T/Camp_us/wiki/12.1-GC)
