@@ -59,7 +59,7 @@
 
 # 9. Paginnation
 ## 9.1 [페이지네이션이란](https://github.com/1COMM1T/Camp_us/wiki/9.1-Pagination)
-## 9.1.1[오프셋기반 vs 커서 기반](https://github.com/1COMM1T/Camp_us/wiki/9.1.1-Offset%E2%80%90Based-vs-Cursor%E2%80%90Based-(Pagination))
+## 9.1.1 [오프셋기반 vs 커서 기반](https://github.com/1COMM1T/Camp_us/wiki/9.1.1-Offset%E2%80%90Based-vs-Cursor%E2%80%90Based-(Pagination))
 
 <br>
 
@@ -73,10 +73,10 @@
 ## 11.1 [APM란](https://github.com/1COMM1T/Camp_us/wiki/11.1.-APM-%EC%9D%B4%EB%9E%80)
 ## 11.2.1 [APM 종류](https://github.com/1COMM1T/Camp_us/wiki/11.2.-APM-%EC%A2%85%EB%A5%98)
 ## 11.2.2 [Pinpoint vs Elastic APM](https://github.com/1COMM1T/Camp_us/wiki/11.2.1-Pinpoint-VS-Elastic-APM)
-## 11.2.3 [Pintpoint란](https://github.com/1COMM1T/Camp_us/wiki/11.2.3.-Pinpoint%EB%9E%80)
+## 11.2.3 [Pinpoint란](https://github.com/1COMM1T/Camp_us/wiki/11.2.3.-Pinpoint%EB%9E%80)
 ## 11.2.4 [Cluster 구성](https://github.com/1COMM1T/Camp_us/wiki/11.2.4.-Cluster-%EA%B5%AC%EC%84%B1)
 ## 11.3 APM 사용법
-## 11.3.1 [Pintpoint 사용법]()
+## 11.3.1 [Pinpoint 사용법]()
 ## 11.3.2 [Elastic APM 사용법]()
 
 <br>
